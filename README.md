@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sachin Sharma 👋
 
-<!--
-**sachinsharma-builds/sachinsharma-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year undergraduate at **IIT Gandhinagar**, learning to build things with code.
 
-Here are some ideas to get you started:
+## What I'm into
+- Python and problem solving (Codeforces: sachin.sharma)
+- AI agents and Claude Code: building projects with agents and reusable skills
+- Learning by shipping small projects, then improving them
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- 🔭 Setting up my first projects this winter break
+- 🌱 Learning: numerical methods, Git workflows, agent-based tooling
+
+## Projects
+| Project | What it is | Stack |
+|---|---|---|
+| _coming soon_ | Physics simulation / finance tracker | Python |
+
+## Competitive programming
+- Codeforces: [sachin.sharma](https://codeforces.com/profile/sachin.sharma), solving steadily and writing up what I learn
+
+## Connect
+- Email: sachin.sharma7941395@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sachin-sharma-52797542b/
