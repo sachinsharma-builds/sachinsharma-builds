@@ -14,7 +14,9 @@ First-year undergraduate at **IIT Gandhinagar**, learning to build things with c
 ## Projects
 | Project | What it is | Stack |
 |---|---|---|
-| Hand-Controlled Mouse | Local Jarvis like Assistant | Python |
+| [Jarvis](https://github.com/sachinsharma-builds/jarvis) | Local-first macOS AI assistant - text chat, push-to-talk voice and a "hey jarvis" wake word, with 18 macOS tools | Node.js, Ollama, whisper.cpp, Piper TTS |
+| [Virtual Air Painter](https://github.com/sachinsharma-builds/air-painter) | Draw on screen in mid-air with your index finger: colors, eraser, undo, save | Python, OpenCV, MediaPipe |
+| [Hand-Controlled Mouse](https://github.com/sachinsharma-builds/hand-mouse) | Control the real mouse cursor with hand gestures - move, click, scroll, drag | Python, OpenCV, MediaPipe |
 
 ## Competitive programming
 - Codeforces: [sachin.sharma](https://codeforces.com/profile/sachin.sharma), solving steadily and writing up what I learn
