@@ -14,7 +14,7 @@ First-year undergraduate at **IIT Gandhinagar**, learning to build things with c
 ## Projects
 | Project | What it is | Stack |
 |---|---|---|
-| _coming soon_ | Physics simulation / finance tracker | Python |
+| Hand-Controlled Mouse | Local Jarvis like Assistant | Python |
 
 ## Competitive programming
 - Codeforces: [sachin.sharma](https://codeforces.com/profile/sachin.sharma), solving steadily and writing up what I learn
